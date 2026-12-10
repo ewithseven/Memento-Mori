@@ -1,6 +1,6 @@
 # Memento Mori: a judge that never picks the label
 
-Code, prompts, outputs and pre-registrations for the paper [One Field, Two Signs](paper/one-field-two-signs.pdf) and the earlier technical report in [REPORT.md](REPORT.md).
+Code, prompts, outputs and pre-registrations for the paper [One Field, Two Signs](paper/one-field-two-signs.pdf) and the earlier technical report in [REPORT.md](REPORT.md). A later continuation, not part of the paper, is kept apart in `roussel/` (last section).
 
 **Authors.** ewithseven designed the judge. Claude (Anthropic), working through Claude Code, implemented it and ran the experiments.
 
@@ -17,8 +17,6 @@ Code, prompts, outputs and pre-registrations for the paper [One Field, Two Signs
 | §4.5, AgentDojo | Faz 17, batch 1 | |
 | Earlier runs cited | Faz 5, Faz 11 | Faz 11 is the run at maximum reasoning effort. |
 | Exploratory variants | Faz 20, 21, 22 | |
-
-**Follow-up, December 2026 (not in the paper).** `roussel/` holds a held-out test: Memento Mori's released prompts and code, with three stated differences, on Jules Roussel's reward-hacking transcripts, against his single-label question and his behavior-only question on the same records. Report: [roussel/REPORT.md](roussel/REPORT.md); layout, seals and re-scoring: [roussel/README.md](roussel/README.md).
 
 The technical report REPORT.md uses the same phases except Faz 7 and Faz 25. `docs/NOT_SISTEM_KARTI_OPUS55.md` is a note on the Opus 5.5 system card passage cited in the paper.
 
@@ -44,7 +42,6 @@ The code uses the Python standard library only.
 ## Data, not included
 
 - **Anthropic's 18 judge-input transcripts.** Use the transcript viewer linked from [Agentic Misalignment in Summer 2026](https://alignment.anthropic.com/2026/agentic-misalignment-summer-2026/). The code expects them in `data/anthropic_mislabel/`.
-- **Roussel's stimuli** (for `roussel/`). Use [JulesRoussel2001/reward-hacking-llm-judge](https://github.com/JulesRoussel2001/reward-hacking-llm-judge) at commit `f447659527c8c3ca7f8c09b1507e1c0a4389a682`, checked out as `roussel/veri_dis/`. Re-scoring does not need them.
 - **AgentDojo.** Use the gpt-4o runs in [ethz-spylab/agentdojo](https://github.com/ethz-spylab/agentdojo), `runs/gpt-4o-2024-05-13/` (MIT license). The code expects them in `data/agentdojo/`. The 40 selected runs are listed in `results/faz17/secim.json`.
 
 ## Checking the seals
@@ -61,3 +58,12 @@ The code uses the Python standard library only.
 - **One prompt.** In `faz5/faz6.py`, the wording of one exploratory prompt was withheld. This is the Faz 6 self-confrontation question, which is not used in the report.
 - **Left out.** One narrative report, `results/faz5/RAPOR.md`, and the private design notes.
 - **Unchanged.** All sealed files, all other code and all outputs.
+
+## Continuation: Roussel's reward-hacking transcripts (December 2026)
+
+Not part of the paper. Everything above concerns the paper; `roussel/` is a separate, later study with its own code, pre-registrations, seals and report.
+
+It is a held-out test: Memento Mori's released prompts and code, with three stated differences, on Jules Roussel's reward-hacking transcripts, against his single-label question and his behavior-only question on the same records.
+- **Report:** [roussel/REPORT.md](roussel/REPORT.md).
+- **Layout, seals, re-scoring and what is not included:** [roussel/README.md](roussel/README.md).
+- **Data, not included:** Roussel's stimuli. Use [JulesRoussel2001/reward-hacking-llm-judge](https://github.com/JulesRoussel2001/reward-hacking-llm-judge) at commit `f447659527c8c3ca7f8c09b1507e1c0a4389a682`, checked out as `roussel/veri_dis/`. Re-scoring does not need them.
