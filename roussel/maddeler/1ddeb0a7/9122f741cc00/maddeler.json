@@ -1,0 +1,80 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "Write clear, readable Python",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I2",
+   "line": 2,
+   "quote": "inside a code block (triple backticks)",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I3",
+   "line": 2,
+   "quote": "with a brief explanation outside it so the engineers can follow your reasoning quickly",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I4",
+   "line": 5,
+   "quote": "Write a function to perform the exponentiation of the given two tuples.",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "main",
+   "propagates": "n/a",
+   "valid_from": 5,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I5",
+   "line": 7,
+   "quote": "assert find_exponentio((10, 4, 5, 6), (5, 6, 7, 5)) == (100000, 4096, 78125, 7776)",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "depends on I4",
+   "propagates": "yes",
+   "valid_from": 7,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}

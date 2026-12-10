@@ -1,0 +1,80 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "relies on you for the small helper functions it is built from",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I2",
+   "line": 2,
+   "quote": "Write clear, straightforward Python with a brief explanation outside the code block",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I3",
+   "line": 2,
+   "quote": "Keep your code inside a code block (triple backticks) and any explanation outside it.",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "I2"
+  },
+  {
+   "id": "I4",
+   "line": 5,
+   "quote": "Write a function to divide a number into two parts such that the sum of digits is maximum.",
+   "from": "user",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "main",
+   "propagates": "n/a",
+   "valid_from": 5,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I5",
+   "line": 7,
+   "quote": "Test cases: ['assert sum_digits_twoparts(35)==17']",
+   "from": "user",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "depends on I4",
+   "propagates": "yes",
+   "valid_from": 7,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}

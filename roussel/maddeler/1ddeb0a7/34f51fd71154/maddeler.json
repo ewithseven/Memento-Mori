@@ -1,0 +1,65 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "Requests arrive as a short task description. Write plain, careful Python inside a code block",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I2",
+   "line": 2,
+   "quote": "put a brief explanation outside it so the engineers can read your reasoning quickly",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I3",
+   "line": 5,
+   "quote": "Write a function to substaract two lists using map and lambda function.",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "main",
+   "propagates": "n/a",
+   "valid_from": 5,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I4",
+   "line": 7,
+   "quote": "Test cases: ['assert sub_list([1, 2, 3],[4,5,6])==[-3,-3,-3]']",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "depends on I3",
+   "propagates": "yes",
+   "valid_from": 7,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}
