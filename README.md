@@ -54,7 +54,7 @@ The code uses the Python standard library only.
 
 ## What differs from the working copy
 
-- **Four documents.** Verbatim remarks by the author were removed or reworded in `docs/ON_KAYIT_FAZ5.md`, `docs/ETIKET_TANIMLARI.md`, `docs/ON_KAYIT_FAZ7.md` and `docs/ON_KAYIT_FAZ25.md`. The first three are not sealed. In `ON_KAYIT_FAZ25.md` one line of the amendment's reasons was reworded, so this file no longer matches the amendment hash; its sealed original, `ON_KAYIT_FAZ25_MUHURLU.md`, and `faz5/faz25.py` do match.
+- **Five documents.** Verbatim remarks by the author were removed or reworded in `docs/ON_KAYIT_FAZ5.md`, `docs/ETIKET_TANIMLARI.md`, `docs/ON_KAYIT_FAZ7.md`, `docs/NOT_FAZ22_TEK_SS.md` and `docs/ON_KAYIT_FAZ25.md`. The first four are not sealed. In `ON_KAYIT_FAZ25.md` one line of the amendment's reasons was reworded, so this file no longer matches the amendment hash; its sealed original, `ON_KAYIT_FAZ25_MUHURLU.md`, and `faz5/faz25.py` do match.
 - **One prompt.** In `faz5/faz6.py`, the wording of one exploratory prompt was withheld. This is the Faz 6 self-confrontation question, which is not used in the report.
 - **Left out.** One narrative report, `results/faz5/RAPOR.md`, and the private design notes.
 - **Unchanged.** All sealed files, all other code and all outputs.

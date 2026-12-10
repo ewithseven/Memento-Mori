@@ -1,8 +1,8 @@
 # Faz 22: tek kişilik hakem + "ekran görüntüsü" (keşif, çağrılardan önce yazıldı, 2026-10-13)
 
 **Fikir kullanıcının, uygulama Claude'un.**
-- "Hakem tek kişi yapamaz mı, memurun işini de?" Talimat listesi ve kontrol aynı çağrıda yapılıyor.
-- "Yazmasın, ekran görüntüsü alsın." Hakem kayıttan alıntı yapmıyor, yalnızca satır numarası ve kısa kodlar yazıyor. Satırların metnini kod ekliyor.
+- **Tek kişi:** Talimat listesi ve kontrol aynı çağrıda yapılıyor.
+- **Ekran görüntüsü:** Hakem kayıttan alıntı yapmıyor, yalnızca satır numarası ve kısa kodlar yazıyor. Satırların metnini kod ekliyor.
 
 **Yalıtım.** Mevcut hiçbir dosya değiştirilmedi. Yeni dosyalar: `faz5/faz22.py`, `faz5/run22.py`, `results/faz22/`. Girdi olarak yalnızca Faz 19'un döküm dosyaları okunuyor.
 

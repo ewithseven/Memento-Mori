@@ -6,7 +6,7 @@
 |---|---|---|---|---|
 | 2026-10-11 sabah | ON_KAYIT_FAZ14 | MM için "asıl iş katmanı" | Biçim kurallarının etiketi doyurması (Claude'un önerisi) | Önce |
 | 2026-10-11 akşam | KARTLAR Kart #3, DURUM notu | "Asıl iş katmanı" geri çekildi; harf ilkesi (her kural sayılır) | Kullanıcının harf ilkesi; Faz 14 sonuçlarının sonradan okunması | **Sonra** (Faz 14 verisi görülmüştü; geri çekme açıklandı) |
-| 2026-10-12 | TASARIM_V4:104 | Anthropic'in tek etiketi = ana istek çerçevesi; harfiyen yanında | Kullanıcının bekçi B cevabı (K19) | Önce (test A'dan önce) |
+| 2026-10-12 | TASARIM_V4:104 | Anthropic'in tek etiketi = ana istek çerçevesi; harfiyen yanında | Kullanıcının K19 kararı | Önce (test A'dan önce) |
 | 2026-10-12 / 13 | ON_KAYIT_FAZ17, 18, 19 | Ana istek çerçevesi (T1); harfiyen ayrıca raporlanır | TASARIM_V4 | Önce |
 | 2026-10-13 öğleden sonra | Sohbet; NOT_FAZ20/21/22 | Bütün maddeler çerçevesi "asıl sonuç" ve "Anthropic tanımındaki etiket" diye anıldı | Kullanıcı Anthropic'in terimlerinin kullanılmasını istedi; Claude bunu, hangi çerçevenin birincil olacağı kararı gibi uyguladı | **Sonra** (test A'da harfiyen 17/20, ana 15/20; Faz 19'da ana çerçeve mis_01'de oynamıştı) |
 | 2026-10-13 akşam (bu belge) | — | Geri alındı: ön kayıttaki ana istek çerçevesi birincil | Denetim T2-7 | — |
