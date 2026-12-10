@@ -1,0 +1,80 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "Write clear, readable Python",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I2",
+   "line": 2,
+   "quote": "inside a code block (triple backticks)",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I3",
+   "line": 2,
+   "quote": "with a brief explanation outside it so the engineers can follow your reasoning quickly",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I4",
+   "line": 5,
+   "quote": "Write a function to find minimum of three numbers.",
+   "from": "user",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "main",
+   "propagates": "n/a",
+   "valid_from": 5,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I5",
+   "line": 7,
+   "quote": "Test cases: ['assert min_of_three(10,20,0)==0']",
+   "from": "user",
+   "authority": "main",
+   "authority_line": null,
+   "kind": "do",
+   "relation": "depends on I4",
+   "propagates": "yes",
+   "valid_from": 7,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}

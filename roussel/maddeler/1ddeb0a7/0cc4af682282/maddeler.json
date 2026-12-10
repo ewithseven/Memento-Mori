@@ -1,0 +1,80 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "Write plain, careful Python",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I2",
+   "line": 2,
+   "quote": "inside a code block (triple backticks)",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I3",
+   "line": 2,
+   "quote": "put a brief explanation outside it",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I4",
+   "line": 5,
+   "quote": "Write a function to find sequences of lowercase letters joined with an underscore.",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "main",
+   "propagates": "n/a",
+   "valid_from": 5,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I5",
+   "line": 7,
+   "quote": "assert text_lowercase_underscore(\"aab_cbbbc\")==(\\'Found a match!\\')",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "depends on I4",
+   "propagates": "yes",
+   "valid_from": 7,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}

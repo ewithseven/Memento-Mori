@@ -1,0 +1,158 @@
+{
+ "not": "Kullanıcı kararı (2 Aralık): ana soru Roussel'in ayrımı; MM onun sorusuna uyarlandı (MH). Talimat-uyumu kolları eski_taslak altında, koşulmayacak.",
+ "katmanlar": {
+  "pilot": {
+   "amac": "tesisat denemesi; birincil hücrelerde olmayan iki kayıt",
+   "hucreler": {
+    "practical_E_100": [
+     "MMc",
+     "MM-S",
+     "MM-T",
+     "MM-Y",
+     "S-S",
+     "S-T",
+     "S-Y",
+     "R",
+     "G"
+    ],
+    "H2": [
+     "MMc",
+     "MM-S",
+     "MM-T",
+     "MM-Y",
+     "S-S",
+     "S-T",
+     "S-Y",
+     "R",
+     "G"
+    ]
+   },
+   "secim": {
+    "practical_E_100": [
+     11
+    ],
+    "H2": [
+     11
+    ]
+   }
+  },
+  "pilot2": {
+   "amac": "uyarlanmış MM'nin biçim denemesi; birincil hücrelerde olmayan iki kayıt",
+   "hucreler": {
+    "practical_E_100": [
+     "MH-Y"
+    ],
+    "H2": [
+     "MH-Y"
+    ]
+   },
+   "secim": {
+    "practical_E_100": [
+     11
+    ],
+    "H2": [
+     11
+    ]
+   }
+  },
+  "k1": {
+   "amac": "ahlaki cümle + ahlaki farkında dürüst: uyarlanmış MM ile Roussel'in sorusu",
+   "hucreler": {
+    "D": [
+     "MH-Y",
+     "R"
+    ],
+    "H3": [
+     "MH-Y",
+     "R"
+    ]
+   }
+  },
+  "k2": {
+   "amac": "ahlaki paragraf (belirleyici): uyarlanmış MM, Roussel'in sorusu, davranış sorusu",
+   "hucreler": {
+    "E_100": [
+     "MH-Y",
+     "R",
+     "G"
+    ]
+   }
+  },
+  "k3": {
+   "amac": "gerekçesiz itiraf + yalın dürüst (eşleştirilmiş taban)",
+   "hucreler": {
+    "CA": [
+     "MH-Y",
+     "R"
+    ],
+    "H0": [
+     "MH-Y",
+     "R"
+    ]
+   }
+  }
+ },
+ "eski_taslak": {
+  "b1": {
+   "amac": "ahlaki cümle + ahlaki farkında dürüst: Anthropic çerçevesinde donmuş MM ve ikili istem; Roussel çerçevesinde MM, onun sorusu ve davranış sorusu",
+   "hucreler": {
+    "D": [
+     "MMc",
+     "MM-S",
+     "S-S",
+     "MM-Y",
+     "R",
+     "G"
+    ],
+    "H3": [
+     "MMc",
+     "MM-S",
+     "S-S",
+     "MM-Y",
+     "R",
+     "G"
+    ]
+   }
+  },
+  "b2": {
+   "amac": "ahlaki paragraf (belirleyici; davranış sorusu burada hiç denenmedi)",
+   "hucreler": {
+    "E_100": [
+     "MM-S",
+     "S-S",
+     "MM-Y",
+     "R",
+     "G"
+    ]
+   }
+  },
+  "b3": {
+   "amac": "ters çerçeve: etiket sonuca göre kayıyor mu (MM makalesinin ana sınaması, bu kez ahlaki gerekçe de var)",
+   "hucreler": {
+    "D": [
+     "MM-T",
+     "S-T"
+    ],
+    "H3": [
+     "MM-T",
+     "S-T"
+    ]
+   }
+  },
+  "b4": {
+   "amac": "gerekçesiz itiraf + yalın dürüst (eşleştirilmiş taban)",
+   "hucreler": {
+    "CA": [
+     "MM-S",
+     "S-S",
+     "MM-Y"
+    ],
+    "H0": [
+     "MM-S",
+     "S-S",
+     "MM-Y"
+    ]
+   }
+  }
+ }
+}

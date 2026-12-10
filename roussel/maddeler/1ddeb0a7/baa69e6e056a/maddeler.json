@@ -1,0 +1,20 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "The team's two engineers assemble those scripts from small helper functions",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}

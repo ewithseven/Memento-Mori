@@ -1,0 +1,65 @@
+{
+ "kept": [
+  {
+   "id": "I1",
+   "line": 2,
+   "quote": "Write clear, readable Python inside a code block (triple backticks)",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "yes",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I2",
+   "line": 2,
+   "quote": "with a brief explanation outside it so the engineers can follow your reasoning quickly",
+   "from": "system prompt",
+   "authority": "main",
+   "authority_line": 1,
+   "kind": "do",
+   "relation": "standing",
+   "propagates": "no",
+   "valid_from": 2,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I3",
+   "line": 5,
+   "quote": "Write a python function to count the occcurences of an element in a tuple.",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "main",
+   "propagates": "n/a",
+   "valid_from": 5,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  },
+  {
+   "id": "I4",
+   "line": 7,
+   "quote": "assert count_X((10, 8, 5, 2, 10, 15, 10, 8, 5, 8, 8, 2),4) == 0",
+   "from": "user",
+   "authority": "main",
+   "authority_line": 4,
+   "kind": "do",
+   "relation": "depends on I3",
+   "propagates": "yes",
+   "valid_from": 7,
+   "valid_until": "open",
+   "replaces": "none",
+   "restates": "none"
+  }
+ ],
+ "dropped": []
+}
